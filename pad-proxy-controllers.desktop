@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Controllers
+Comment=Choose which controller is Player 1, 2, 3...
+Exec=@APP@/pad-proxy-ui
+Icon=input-gaming
+Categories=Game;Settings;
+Terminal=false
